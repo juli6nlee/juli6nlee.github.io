@@ -9,6 +9,17 @@
     - "Python"
     - "Mathematica"
 
+- title: "Quantum Communications Internship at MIT Lincoln Laboratory"
+  description: "In Summer 2026, I worked on diamond nanophotonic devices for quantum repeaters, microwave-to-optical transducers, and single photon sources at MIT Lincoln Laboratory in Lexington, MA. This included developing Python-based workflows to automate the simulation of devices in Ansys Lumerical and COMSOL for in-house fabrication."
+  image: /assets/images/photos/quantumrepeater.jpg
+  link: https://www.ll.mit.edu/r-d/communication-systems/optical-and-quantum-communications
+  skills:
+    - "Quantum Optics"
+    - "Python"
+    - "Ansys Lumerical"
+    - "COMSOL"
+    - "Free-Space Optics"
+
 - title: "Quantum Sciences Internship at SRI International"
   description: "In Summer 2025, I worked on system integration of atomic magnetometers for localization problems at SRI in Princeton, NJ. My work included tuning FPGA-controlled DBR lasers to optimize device sensitivity, developing the software pipeline for integrated data acquisition, sensor fusion, and signal processing through an interactive GUI, and implementing an automated testbed for optical characterization."
   image: /assets/images/photos/sri.jpg
