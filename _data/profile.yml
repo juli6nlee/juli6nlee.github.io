@@ -23,18 +23,19 @@ orcid: 0009-0009-5807-6730
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am a fourth-year undergraduate student at Cornell University studying Engineering Physics with interests in atomic physics and experimental quantum science. My research experience spans nonlinear and quantum optics, atomic magnetometry, and trapped-ion systems. I am particularly interested in quantum technologies for sensing, communication, and information processing.
+    I am a fourth-year undergraduate student at Cornell University studying Engineering Physics interested in quantum technologies for <u>sensing</u>, <u>communication</u>, and <u>information processing</u><br><br>
+    My research experience spans <strong>nonlinear and quantum optics</strong>, <strong>atomic magnetometry</strong>, and <strong>trapped-ion systems</strong>
   </p>
   <p>
-    On campus, I am an undergraduate research assistant advised by <a href="https://www.duffield.cornell.edu/people/or-katz/" target="_blank">Prof. Or Katz</a> at Cornell on quantum sensing for the <a href="https://iontrap.aep.cornell.edu/research/dark-matter/" target="_blank">search for dark matter</a>. 
-    Previously under Prof. Katz, I co-led efforts towards a novel photonic quantum memory with the <a href="https://cornellqca.com/#/" target="_blank">Cornell Quantum Computing Association</a> and worked on beam delivery optics for the group's Ba<sup>137</sup> ion trap. 
+    On campus, I conduct research under <a href="https://www.duffield.cornell.edu/people/or-katz/" target="_blank">Prof. Or Katz</a> on quantum sensing for the <a href="https://iontrap.aep.cornell.edu/research/dark-matter/" target="_blank">search for dark matter</a>. 
+    Under Prof. Katz, I co-led efforts towards a novel photonic quantum memory with the <a href="https://cornellqca.com/#/" target="_blank">Cornell Quantum Computing Association</a> and worked on beam delivery optics for the group's Ba<sup>137</sup> ion trap. 
   </p>
-  <p>
-    In the past, I've worked in the <a href="https://www.ll.mit.edu/r-d/communication-systems/optical-and-quantum-communications" target="_blank">Quantum and Optical Communications Group</a> at MIT Lincoln Laboratory on diamond nanophotonic devices for quantum interconnects in collaboration with the <a href="https://qp.mit.edu/"="_blank"> Quantum Photonics & AI Group </a> at MIT. Prior to that, I interned at <a href="https://www.sri.com/quantum" target="_blank">SRI International</a> in the Applied Systems and Technology Division, where I worked on system integration of atomic magnetometers for pointing, navigation, and timing (PNT) problems in collaboration with <a href="https://twinleaf.com/" target="_blank">Twinleaf</a> and the <a href="https://romalis.scholar.princeton.edu/" target="_blank">Romalis Group</a> at Princeton. Earlier, I was a research assistant in the <a href="https://disa.aep.cornell.edu/" target="_blank">Disa Lab</a> at Cornell working on ultrafast pulse compression for terahertz generation and spectroscopy of ferroelectric and ferromagnetic materials. 
-  </p>
-  <p>
-    Research keywords: <span class="text-hl"><u>atomic physics</u></span>, <span class="text-hl"><u>quantum sensing</u></span>, <span class="text-hl"><u>optical communication</u></span>, and <span class="text-hl"><u>precision measurement</u></span>.
-  </p>
+  <p class="mb-2">In the past, I've worked:</p>
+  <ul class="pl-4">
+    <li class="mb-2">in the <a href="https://www.ll.mit.edu/r-d/communication-systems/optical-and-quantum-communications" target="_blank">Quantum and Optical Communications Group</a> at MIT Lincoln Laboratory on diamond nanophotonic devices for quantum interconnects in collaboration with the <a href="https://qp.mit.edu/" target="_blank">Quantum Photonics &amp; AI Group</a> at MIT</li>
+    <li class="mb-2">as an intern at <a href="https://www.sri.com/quantum" target="_blank">SRI International</a> in the Applied Systems and Technology Division, where I worked on system integration of atomic magnetometers for pointing, navigation, and timing (PNT) problems in collaboration with <a href="https://twinleaf.com/" target="_blank">Twinleaf</a> and the <a href="https://romalis.scholar.princeton.edu/" target="_blank">Romalis Group</a> at Princeton</li>
+    <li>as a research assistant in the <a href="https://disa.aep.cornell.edu/" target="_blank">Disa Lab</a> at Cornell working on ultrafast pulse compression for terahertz generation and spectroscopy of ferroelectric and ferromagnetic materials</li>
+  </ul>
   <p>
   I am actively seeking Ph.D. and industry positions starting Fall 2027. If you or any of your colleagues are interested in my profile, please feel free to reach out!
   </p>

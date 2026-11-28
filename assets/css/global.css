@@ -15,10 +15,7 @@ html {
     --link-hover-color: #ff6f61;
     --navbar-bg: #1a2238;
     --navbar-text: #ffffff;
-    --theme-toggle-bg: #24304d;
     --theme-toggle-icon: #ffffff;
-    --theme-toggle-border: #ffffff;
-    --theme-toggle-hover: #314062;
     --input-bg: #ffffff;
     --input-border: #d8dee6;
     --input-text: #212529;
@@ -38,10 +35,7 @@ html {
     --link-hover-color: #ff9a8f;
     --navbar-bg: #0f172a;
     --navbar-text: #f8fafc;
-    --theme-toggle-bg: #ffffff;
-    --theme-toggle-icon: #0f172a;
-    --theme-toggle-border: #ffffff;
-    --theme-toggle-hover: #e8eefc;
+    --theme-toggle-icon: #f8fafc;
     --input-bg: #111827;
     --input-border: #334155;
     --input-text: #e5e7eb;
